@@ -3,7 +3,7 @@
 
 # Hi 👋, I'm Imran
 
-### Software Developer | Backend Engineer | AI Enthusiast
+### Software Developer | Backend Engineer | AI Integrations
 
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=23&pause=1000&color=38BDF8&center=true&vCenter=true&width=700&lines=Backend+Developer;Building+Scalable+Applications;AI+%26+LLM+Integrations;Passionate+About+System+Design)](https://git.io/typing-svg)
 
@@ -98,15 +98,17 @@ secure and intelligent software applications.
 
 ## 🚀 Engineering Experience
 
-| Domain | Experience |
+| Domain | Technologies & Experience |
 |---|---|
-| Backend Engineering | REST APIs, Django, Node.js |
+| Backend Engineering | Python, Django, DRF, Node.js, Express |
+| Frontend Development | React, HTML, CSS, Material UI |
 | SaaS Development | Multi-tenancy, RBAC, SSO |
-| AI Engineering | LLMs, RAG, MCP, AI integrations |
+| AI Engineering | LLMs, RAG, MCP, FAISS |
 | Real-Time Systems | WebSockets, WebRTC, Socket.IO |
-| Payment Systems | Stripe, subscriptions, billing |
-| Security | JWT, OAuth, authentication, authorization |
+| Payment Systems | Stripe, Subscriptions, Billing |
+| Security | JWT, OAuth, Authentication, Authorization |
 | Database Engineering | PostgreSQL, MongoDB, Redis |
+| Background Processing | Celery, Redis |
 
 ---
 
@@ -114,11 +116,33 @@ secure and intelligent software applications.
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=Imransd9121&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Statistics"/>
+<img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Imransd9121&theme=tokyonight" alt="GitHub Profile Details"/>
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Imransd9121&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages"/>
+</div>
 
-<img width="70%" src="https://streak-stats.demolab.com?user=Imransd9121&theme=tokyonight&hide_border=true" alt="GitHub Streak"/>
+<div align="center">
+
+<img width="48%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Imransd9121&theme=tokyonight" alt="GitHub Stats"/>
+
+<img width="48%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Imransd9121&theme=tokyonight" alt="Repository Languages"/>
+
+</div>
+
+<div align="center">
+
+<img width="48%" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Imransd9121&theme=tokyonight" alt="Most Used Languages"/>
+
+<img width="48%" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=Imransd9121&theme=tokyonight&utcOffset=5.5" alt="Productive Time"/>
+
+</div>
+
+---
+
+## 🔥 GitHub Streak
+
+<div align="center">
+
+<img width="85%" src="https://streak-stats.demolab.com?user=Imransd9121&theme=tokyonight&hide_border=true" alt="GitHub Streak"/>
 
 </div>
 
@@ -126,7 +150,13 @@ secure and intelligent software applications.
 
 ## 📈 Contribution Activity
 
-[![GitHub Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=Imransd9121&theme=tokyo-night&hide_border=true)](https://github.com/Imransd9121)
+<div align="center">
+
+<a href="https://github.com/Imransd9121">
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=Imransd9121&theme=tokyo-night&hide_border=true" alt="Contribution Activity Graph"/>
+</a>
+
+</div>
 
 ---
 
